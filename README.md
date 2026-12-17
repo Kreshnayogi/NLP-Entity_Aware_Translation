@@ -1,6 +1,6 @@
 # Entity-Aware Machine Translation (English → German)
 
-A modular NLP pipeline built for **SemEval 2025 Task 2 (Entity-Aware Machine Translation)** that separates sentence-structure translation from named-entity localization. While the official SemEval task spans multiple target languages, our team focused specifically on the **English → German** track. Instead of fine-tuning an end-to-end model, the system masks entities with **Flair NER**, translates sentence skeletons zero-shot with **Meta NLLB-200-distilled-600M**, and localizes entities using **Google Gemini Pro** via category-conditioned, one-shot JSON batching.
+A modular NLP pipeline built for the **SemEval 2025 Task 2 (Entity-Aware Machine Translation)** that separates sentence-structure translation from named-entity localization. While the official SemEval task spans multiple target languages, our team focused specifically on the **English → German** track. Instead of fine-tuning an end-to-end model, the system masks entities with **Flair NER**, translates sentence skeletons zero-shot with **Meta NLLB-200-distilled-600M**, and localizes entities using **Google Gemini Pro** via category-conditioned, one-shot JSON batching.
 
 This repository hosts my core contribution—the **LLM Entity Translation Module** ([`Entity_Translator/`](Entity_Translator/))—alongside the team's earlier **Seq2Seq LSTM baseline** ([`model.py`](model.py), [`train.py`](train.py), [`data.py`](data.py), [`val.py`](val.py), [`metrics.py`](metrics.py)).
 
